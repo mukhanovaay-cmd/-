@@ -1,0 +1,393 @@
+/* ===== ОСНОВА ===== */
+body {
+  margin: 0;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1c1c1c;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: #1c1c1c;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+}
+
+/* ===== ШАПКА И МЕНЮ ===== */
+.top {
+  background-color: #81d8d0;
+  padding: 28px 5%;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background-color: #ffffff;
+  border: 2px solid #1c1c1c;
+  border-radius: 999px;
+  padding: 12px 14px 12px 28px;
+}
+
+.logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 16px;
+}
+
+.links a {
+  padding: 10px 16px;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: background-color 0.3s;
+}
+
+.links a:hover {
+  background-color: #eefaf8;
+}
+
+.links a.active {
+  background-color: #1c1c1c;
+  color: #ffffff;
+}
+
+/* на главной бирюзовый фон до самого низа */
+.home {
+  flex-grow: 1;
+}
+
+/* ===== ГЛАВНЫЙ ЭКРАН ===== */
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 60px 0 80px;
+}
+
+.hero .small {
+  font-style: italic;
+  font-size: 20px;
+  margin: 0 0 14px;
+}
+
+.hero h1 {
+  font-size: 96px;
+  line-height: 1;
+  margin: 0;
+}
+
+.hero .text {
+  font-size: 21px;
+  max-width: 480px;
+  margin: 24px 0 34px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #1c1c1c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 18px 38px;
+  border-radius: 999px;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.06);
+}
+
+.stickers {
+  position: relative;
+  height: 440px;
+}
+
+.circle {
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  left: 30px;
+  right: 30px;
+  background-color: #ffffff;
+  border-radius: 48% 52% 46% 54%;
+}
+
+/* стикеры покачиваются */
+.st {
+  position: absolute;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-14px); }
+}
+
+/* ===== РАЗДЕЛЫ ===== */
+.section {
+  padding: 90px 5%;
+}
+
+.light {
+  background-color: #eefaf8;
+}
+
+.tiffany {
+  background-color: #81d8d0;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  font-style: italic;
+  font-size: 52px;
+  margin: 6px 0 0;
+}
+
+.sub {
+  text-align: center;
+  font-style: italic;
+  color: #4a6f6c;
+  margin: 6px 0 44px;
+}
+
+.center {
+  text-align: center;
+}
+
+/* блоки плавно появляются */
+.appear {
+  animation: appear 0.9s ease both;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== ЗНАЕТЕ ЛИ ВЫ ===== */
+.fact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  background-color: #ffffff;
+  border: 3px dashed #0abab5;
+  border-radius: 32px;
+  padding: 40px 48px;
+}
+
+.fact div {
+  flex: 1 1 400px;
+}
+
+.fact h2 {
+  font-style: italic;
+  font-size: 30px;
+  margin: 0;
+}
+
+.big {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #078a86;
+}
+
+/* ===== ГАЛЕРЕЯ ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  text-align: center;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 10px solid #ffffff;
+  border-radius: 28px;
+  box-sizing: border-box;
+  transition: transform 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.04) rotate(-1deg);
+}
+
+.gallery p {
+  font-style: italic;
+  margin: 12px 0 0;
+}
+
+/* ===== ИСТОРИЯ ===== */
+.timeline {
+  border: 2px solid #1c1c1c;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  padding: 22px 32px;
+}
+
+.row:nth-child(odd) {
+  background-color: #eefaf8;
+}
+
+.year {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 26px;
+  color: #078a86;
+}
+
+/* ===== КАРТОЧКИ ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid #81d8d0;
+  border-radius: 28px;
+  padding: 28px 24px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(10, 186, 181, 0.25);
+}
+
+.card h3 {
+  font-style: italic;
+  font-size: 30px;
+  margin: 10px 0 6px;
+}
+
+.card p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.quote {
+  margin: 0 auto;
+  max-width: 900px;
+  text-align: center;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 40px;
+  line-height: 1.3;
+}
+
+/* ===== БАССЕЙН ===== */
+.num {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 54px;
+  color: #078a86;
+  line-height: 1.1;
+}
+
+.note {
+  margin: 24px 0 0;
+  background-color: #81d8d0;
+  border-radius: 999px;
+  padding: 18px 24px;
+  text-align: center;
+}
+
+/* ===== БЕЗОПАСНОСТЬ И СЛОВАРИК ===== */
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.box {
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 36px 40px;
+}
+
+.box h2 {
+  font-style: italic;
+  font-size: 40px;
+  margin: 0 0 16px;
+}
+
+.box .icon {
+  float: right;
+  position: static;
+}
+
+.box b {
+  color: #078a86;
+}
+
+/* ===== ПОДВАЛ ===== */
+.footer {
+  margin-top: auto;
+  background-color: #1c1c1c;
+  color: #81d8d0;
+  text-align: center;
+  padding: 44px 5%;
+  border-top: 14px solid #ffffff;
+}
+
+.footer p {
+  margin: 10px 0 0;
+}
+
+.footer .name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+/* ===== ТЕЛЕФОН ===== */
+@media (max-width: 800px) {
+  .hero, .two, .gallery { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: 60px; }
+  .title { font-size: 38px; }
+  .row { grid-template-columns: 1fr; gap: 4px; }
+  .stickers { height: 320px; }
+}
+
+.footer a {
+  color: #ffffff;
+}
